@@ -1,0 +1,1 @@
+This repository is a collection of projects, coding experiments and useful utilities built along the journey of software development
